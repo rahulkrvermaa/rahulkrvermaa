@@ -4,7 +4,7 @@
 
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&center=true&vCenter=true&width=720&lines=Building+things+that+matter+%F0%9F%9A%80;Exploring+Web+Development+%26+AI%2FML+%F0%9F%A4%96;Turning+ideas+into+working+products+%F0%9F%92%A1;Learn.+Build.+Break.+Improve.+Repeat.+%F0%9F%94%A5" alt="Typing SVG" /> </p>
 
-<p align="center"> <a href="https://rahulverma404.netlify.app/"> <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-161B22?style=for-the-badge"/> </a> <a href="https://github.com/rahulkrvermaa"> <img src="https://img.shields.io/badge/GitHub-rahulkrvermaa-161B22?style=for-the-badge&logo=github"/> </a> </p>
+<p align="center"> <a href="https://my-portfolio0143.vercel.app/"> <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-161B22?style=for-the-badge"/> </a> <a href="https://github.com/rahulkrvermaa"> <img src="https://img.shields.io/badge/GitHub-rahulkrvermaa-161B22?style=for-the-badge&logo=github"/> </a> </p>
 
 ---
 
@@ -239,7 +239,7 @@ I believe the best way to learn software development is by building real project
 I'm always interested in connecting with developers, collaborating on projects, and learning from the community.
 
 <p align="center">
-  <a href="https://rahulverma404.netlify.app/">🌐 Portfolio</a> •
+  <a href="https://my-portfolio0143.vercel.app/">🌐 Portfolio</a> •
   <a href="https://www.linkedin.com/in/rahul-kumar-verma-40a351295">💼 LinkedIn</a> •
   <a href="https://leetcode.com/u/rahulkrverma/">🧩 LeetCode</a> •
   <a href="mailto:rahulkrverma0143@gmail.com">📧 Email</a>
