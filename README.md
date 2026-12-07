@@ -1,3 +1,4 @@
+# 👋 Hi, I'm Rahul Verma
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:ec4899&height=240&section=header&text=HELLO%20WORLD!&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=I'm%20Rahul%20Verma%20%20%20%20%7C%20%20%20%20Web%20Developer%20%7C%20AI%2FML%20Explorer&descSize=18&descAlignY=55" alt="Profile Banner"/>
 </p>
