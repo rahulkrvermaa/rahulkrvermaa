@@ -1,12 +1,20 @@
-# 👋 Hi, I'm Rahul Verma
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:ec4899&height=240&section=header&text=HELLO%20WORLD!&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=I'm%20Rahul%20Verma%20%20%20%20%7C%20%20%20%20Web%20Developer%20%7C%20AI%2FML%20Explorer&descSize=18&descAlignY=55" alt="Profile Banner"/>
+</p>
 
-## B.Tech CSE Student · Web Developer · AI/ML Explorer
+<p align="center">
+  <a href="https://github.com/rahulkrvermaa">
+    <img src="https://img.shields.io/badge/GITHUB-RAHULKRVERMAA-24292F?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://my-portfolio0143.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20NOW-ff4b2b?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=rahulkrvermaa&style=for-the-badge&color=5e60ce" />
+</p>
 
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&center=true&vCenter=true&width=720&lines=Building+things+that+matter+%F0%9F%9A%80;Exploring+Web+Development+%26+AI%2FML+%F0%9F%A4%96;Turning+ideas+into+working+products+%F0%9F%92%A1;Learn.+Build.+Break.+Improve.+Repeat.+%F0%9F%94%A5" alt="Typing SVG" /> </p>
-
-<p align="center"> <a href="https://my-portfolio0143.vercel.app/"> <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-161B22?style=for-the-badge"/> </a> <a href="https://github.com/rahulkrvermaa"> <img src="https://img.shields.io/badge/GitHub-rahulkrvermaa-161B22?style=for-the-badge&logo=github"/> </a> </p>
-
----
+<p align="center"> 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&center=true&vCenter=true&width=720&lines=Building+things+that+matter+%F0%9F%9A%80;Exploring+Web+Development+%26+AI%2FML+%F0%9F%A4%96;Turning+ideas+into+working+products+%F0%9F%92%A1;Learn.+Build.+Break.+Improve.+Repeat.+%F0%9F%94%A5" alt="Typing SVG" /> 
+</p>
 
 ## 🧑‍💻 About Me
 
@@ -47,52 +55,78 @@ An AI-based project focused on reconstructing **3D subsurface ocean temperature 
 
 ---
 
-### 💱 Currency Converter
+### 🚆 Indian Railway — Real-Time Railway Intelligence Platform
 
-**React • Vite • JavaScript • CSS**
+**React • TypeScript • Tailwind CSS • REST APIs • Data Visualization**
 
-A responsive currency-conversion web application built with React and Vite.
+A modern railway intelligence platform designed to provide **real-time train tracking, route visualization, delay analytics and weather insights** through an interactive interface.
 
 **Highlights**
 
-* ⚡ React + Vite
-* 💱 Currency conversion functionality
-* 🧩 Component-based architecture
-* 📱 Responsive interface
-* 🎯 Simple and user-friendly UI
-* 🌐 API-ready structure
+* 🚆 Real-time train tracking and running status
+* 🗺️ Interactive route and station visualization
+* 📊 Train delay analysis and performance insights
+* 🌦️ Weather intelligence integration
+* 🔗 Real-time railway data using RailRadar APIs
+* 📱 Modern and responsive user interface
 
 <p>
-  <a href="https://github.com/rahulkrvermaa/Currency-Convertor">
+  <a href="https://github.com/rahulkrvermaa/indian-railway">
     <img src="https://img.shields.io/badge/🔗_GitHub-Repository-black?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://rahulkrvermaa.github.io/Currency-Convertor">
+  <a href="https://indian-railway-seven.vercel.app/">
     <img src="https://img.shields.io/badge/🚀_Live_Demo-success?style=for-the-badge"/>
   </a>
 </p>
 
 ---
 
-### 🎨 Obys Agency — Frontend Experience
+### 📰 NewsVerify AI — AI-Powered News Verification Platform
 
-**HTML • CSS • JavaScript • GSAP • ScrollTrigger • Locomotive Scroll**
+**Python • FastAPI • LLM • NLP • RAG • React • TypeScript**
 
-A frontend recreation inspired by Obys Agency, focused on **creative layouts, animations, smooth scrolling and interactive experiences**.
+An intelligent news verification platform designed to **extract factual claims from news articles, retrieve relevant evidence and evaluate their authenticity** using AI-powered verification and grounding techniques.
 
 **Highlights**
 
-* 🎬 GSAP animations
-* 🖱️ Smooth scrolling with Locomotive Scroll
-* ✨ Scroll-triggered interactions
-* 🎨 Creative typography and layouts
-* 📱 Responsive frontend experience
-* 🧩 Interactive UI effects
+* 🧠 LLM-powered proposition and factual claim extraction
+* 🔍 Automated evidence retrieval using web search
+* 📚 Retrieval-Augmented Generation (RAG)
+* ⚖️ Evidence-based claim verification and classification
+* 🔬 Natural Language Processing and semantic similarity
+* 🛡️ Source-grounded analysis to reduce AI hallucinations
+* 📊 Structured verification reports with supporting evidence
 
 <p>
-  <a href="https://github.com/rahulkrvermaa/Project-obys-agency">
+  <a href="https://github.com/rahulkrvermaa/NewsVerifyAI">
     <img src="https://img.shields.io/badge/🔗_GitHub-Repository-black?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://rahulkrvermaa.github.io/Project-obys-agency/">
+</p>
+
+---
+
+### 🍔 QuickBiteOS — Smart Food Ordering & Management System
+
+**React • TypeScript • Supabase • PostgreSQL • Tailwind CSS**
+
+A modern, multi-tenant food ordering and management platform designed to **digitize restaurant operations, streamline customer orders, automate pickup tokens and simplify payment management**.
+
+**Highlights**
+
+* 📱 QR code-based digital menu and food ordering
+* 💳 Integrated online payment processing
+* 🎟️ Automated pickup token generation
+* ⚡ Real-time order tracking and status updates
+* 🏪 Multi-business and multi-branch architecture
+* 📊 Administrative and staff management dashboards
+* 🔐 Secure authentication and Row-Level Security (RLS)
+* 🧪 Automated testing and production-oriented architecture
+
+<p>
+  <a href="https://github.com/rahulkrvermaa/QuickBiteOS">
+    <img src="https://img.shields.io/badge/🔗_GitHub-Repository-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://quickbiteos.vercel.app/">
     <img src="https://img.shields.io/badge/🚀_Live_Demo-success?style=for-the-badge"/>
   </a>
 </p>
